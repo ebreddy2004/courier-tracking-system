@@ -1,0 +1,11 @@
+# Block heavy package folders for both layers
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Hide build tracking folders
+frontend/build/
+
+# Do not track local database files or secret keys
+*.sqlite
+.env
